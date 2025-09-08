@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VIP Keys</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>🔐 VIP Access</h1>
+
+    <!-- Password Input -->
+    <div class="vip-login">
+      <input type="password" id="vipPassword" placeholder="Enter VIP Password">
+      <button class="btn" onclick="checkPassword()">Unlock</button>
+    </div>
+
+    <!-- Hidden VIP Content -->
+    <div id="vipContent" class="hidden">
+      <div class="server-card">
+        <span class="server-name">⭐ VIP Server 1</span>
+        <button class="btn" onclick="copyKey('vip-key-12345')">Copy</button>
+      </div>
+
+      <div class="server-info">
+        <p><strong>IP:</strong> 192.168.0.1</p>
+        <p><strong>Server Name:</strong> Premium Node 1</p>
+        <p><strong>Type:</strong> All SIM / All WiFi</p>
+        <p><strong>Use:</strong> All Social Media</p>
+      </div>
+      <button class="btn" onclick="window.location.href='index.html'">⬅️ Back to Free Key</button>
+    </div>
+</body>
+</html>

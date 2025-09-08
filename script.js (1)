@@ -1,0 +1,22 @@
+// Copy function
+function copyKey(key) {
+  navigator.clipboard.writeText(key).then(() => {
+    alert("✅ Key အား Copy ယူပြီးပါပြီ။ V2RA or Hiddify App တွင် Paste လုပ်ပြီး အသုံးပြုနိုင်ပါသည်။");
+  });
+}
+
+// VIP Password Check
+function checkPassword() {
+  const password = document.getElementById("vipPassword").value.trim();
+  const vipContent = document.getElementById("vipContent");
+
+  // VIP Password (ပြောင်းလို့ရတယ်)
+  const correctPassword = "vip2025";
+
+  if (password === correctPassword) {
+    vipContent.classList.remove("hidden");
+    alert("✅ VIP Access Granted!");
+  } else {
+    alert("❌ Wrong Password!");
+  }
+}
